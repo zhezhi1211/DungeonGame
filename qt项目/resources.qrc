@@ -1,0 +1,26 @@
+<RCC>
+    <qresource prefix="/assets">
+        <file>assets/backgrounds/forest_far.png</file>
+        <file>assets/backgrounds/forest_mid.png</file>
+        <file>assets/backgrounds/cave_far.png</file>
+        <file>assets/backgrounds/cave_mid.png</file>
+        <file>assets/backgrounds/fortress_far.png</file>
+        <file>assets/backgrounds/fortress_mid.png</file>
+        <file>assets/tiles/forest_ground.png</file>
+        <file>assets/tiles/cave_ground.png</file>
+        <file>assets/tiles/fortress_ground.png</file>
+        <file>assets/ui/panel.png</file>
+        <file>assets/ui/frame.png</file>
+        <file>assets/ui/bar_frame.png</file>
+        <file>assets/effects/slash.png</file>
+        <file>assets/effects/magic_slash.png</file>
+        <file>assets/effects/enhanced_slash.png</file>
+        <file>assets/effects/dash_trail.png</file>
+        <file>assets/effects/hit_spark.png</file>
+        <file>assets/effects/portal.png</file>
+        <file>assets/effects/star_rift.png</file>
+        <file>assets/effects/meteor.png</file>
+        <file>assets/effects/crystal_burst.png</file>
+        <file>assets/effects/root_spike.png</file>
+    </qresource>
+</RCC>

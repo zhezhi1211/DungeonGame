@@ -1,0 +1,19 @@
+# ninja log v5
+2	416	0	D:/task/DungeonGame/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	995d9ab6ea648189
+622	4044	8003912513986632	CMakeFiles/DungeonGame.dir/mainwindow.cpp.obj	e1a63397a98ddd6b
+20	616	8003912479033054	DungeonGame_autogen/timestamp	7f5ace78cbb3ed8a
+616	4097	8003912514507794	CMakeFiles/DungeonGame.dir/DungeonGame_autogen/mocs_compilation.cpp.obj	479a59984a612f01
+20	616	8003912479033054	DungeonGame_autogen/mocs_compilation.cpp	7f5ace78cbb3ed8a
+566	698	8002998480140901	D:/task/DungeonGame/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/DungeonGame_autogen/EWIEGA46WW/qrc_resources.cpp	8a445103b5b23151
+20	616	8003912479033054	D:/task/DungeonGame/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/DungeonGame_autogen/mocs_compilation.cpp	7f5ace78cbb3ed8a
+20	616	8003912479033054	D:/task/DungeonGame/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/DungeonGame_autogen/timestamp	7f5ace78cbb3ed8a
+435	1995	7999965473637208	CMakeFiles/DungeonGame.dir/main.cpp.obj	cf3e74c441ad4615
+5911	7196	8003912545416194	DungeonGame.exe	258111cddc1de2dd
+456	2545	8002998988914412	build.ninja	a02eb05e707be47d
+677	2789	8000026907179261	CMakeFiles/DungeonGame.dir/dungeonmap.cpp.obj	19b982ef0ae67d63
+633	5534	8003912528808226	CMakeFiles/DungeonGame.dir/gamemanager.cpp.obj	d4ae02d40c260e7b
+627	5910	8003912532621032	CMakeFiles/DungeonGame.dir/gamewidget.cpp.obj	ecfede789c2370b6
+681	3189	8000026911170062	CMakeFiles/DungeonGame.dir/dungeongenerator.cpp.obj	3b4ac62139717b9e
+566	698	8002998480140901	DungeonGame_autogen/EWIEGA46WW/qrc_resources.cpp	8a445103b5b23151
+722	1105	8002998484309124	CMakeFiles/DungeonGame.dir/DungeonGame_autogen/EWIEGA46WW/qrc_resources.cpp.obj	265a138ca611a18a
+479	1098	0	D:/task/DungeonGame/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	995d9ab6ea648189
